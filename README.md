@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Adventure Creator
 *Check out my [**Medium post**](https://medium.com/@noltron000/decisions-adventures-and-trees-ca91a1885600) about choose-your-own-adventure stories!*
 
