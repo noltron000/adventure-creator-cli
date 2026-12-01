@@ -4,7 +4,7 @@
 *Check out my [**Medium post**](https://medium.com/@noltron000/decisions-adventures-and-trees-ca91a1885600) about choose-your-own-adventure stories!*
 
 > ### Author's Note
-> As an avid fan of *D&D*, *Undertale*, roleplaying games, and good stories in general, it's no surprise that I am passionate about some of their classic roots: *choose-your-own-adventure stories*.
+> As an avid fan of *Dungeons & Dragons*, *Undertale*, roleplaying games, and good stories in general, it's no surprise that I am passionate about some of their most classic roots: *choose-your-own-adventure stories*.
 > This medium for games and stories also really flourished alongside vintage command-line-based computers.
 > There is something especially unique and exciting about this format, maybe its the combination of tech and the storytelling medium?
 > So, what better way is there to celebrate it, than to create an app that helps you author them yourself.
@@ -15,7 +15,7 @@ Using this script, you can write your own stories and map out their branches.
 ![Branching Pathways](https://repository-images.githubusercontent.com/223473743/9fd5cc80-1613-11ea-8937-754e951c438a)
 
 ## Requirements
-Python 3.14 or newer is required.
+Python 3.14 or newer is required to run this project.
 
 ## Usage
 1. Clone the project to a directory of your choice.
